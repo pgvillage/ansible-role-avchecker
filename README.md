@@ -3,7 +3,7 @@ AVChecker
 
 Avchecker is a simple tool to track availability of PostgreSQL in a cluster.
 This role installs avchecker as a systemd service.
-This role is part of PgVillage, which is an opinated PostgreSQL deployment for Virtual Machines.
+This role is part of PgVillage, which is an opinionated PostgreSQL deployment for Virtual Machines.
 
 Requirements
 ------------
